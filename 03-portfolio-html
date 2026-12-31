@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="My personal portfolio documenting my journey in Web Development and Cybersecurity.">
+
+    <title>My Cybersecurity Portfolio</title>
+
+    
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+
+        <p>
+            Aspiring Cybersecurity Learner |
+            Web Development Enthusiast
+        </p>
+
+        <p>
+            Learning Today, Building a Secure Tomorrow.
+        </p>
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#learning">Learning Journey</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Connect</a>
+    </nav>
+
+
+    <main>
+
+        <!-- ABOUT ME -->
+
+        <section id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                Hello! Welcome to my personal portfolio.
+            </p>
+
+            <p>
+                I am currently learning Web Development
+                and Cybersecurity. I am interested in
+                understanding how websites work, how
+                computers communicate over networks,
+                and how digital systems can be protected
+                from cyber threats.
+            </p>
+
+            <p>
+                My learning journey includes practising
+                HTML, understanding networking concepts,
+                and exploring cybersecurity fundamentals.
+            </p>
+
+            <p>
+                I believe in continuous learning,
+                practical experience, and improving
+                my technical knowledge every day.
+            </p>
+
+        </section>
+
+
+        <!-- TECHNICAL SKILLS -->
+
+        <section id="skills">
+
+            <h2>My Technical Skills</h2>
+
+            <div class="skills">
+
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Java</span>
+                <span>Networking</span>
+                <span>Cybersecurity</span>
+                <span>TCP/IP</span>
+                <span>UDP</span>
+                <span>DNS</span>
+
+            </div>
+
+            <p style="margin-top: 15px;">
+                These are the technologies and concepts
+                I am learning and practising as part
+                of my technical journey.
+            </p>
+
+        </section>
+
+
+        <!-- LEARNING JOURNEY -->
+
+        <section id="learning">
+
+            <h2>My Learning Journey</h2>
+
+            <h3>My Learning Steps</h3>
+
+            <ol>
+                <li>Learn HTML fundamentals.</li>
+                <li>Understand CSS and web page styling.</li>
+                <li>Practise Java programming.</li>
+                <li>Understand computer networking.</li>
+                <li>Learn TCP and UDP protocols.</li>
+                <li>Understand DNS, HTTP, and HTTPS.</li>
+                <li>Explore cybersecurity fundamentals.</li>
+                <li>Practise and build technical projects.</li>
+            </ol>
+
+            <h3 style="margin-top: 20px;">
+                Topics Covered So Far
+            </h3>
+
+            <ul>
+                <li>Internet and network fundamentals</li>
+                <li>IP addresses and DNS</li>
+                <li>HTTP and HTTPS</li>
+                <li>LAN, MAN, and WAN</li>
+                <li>TCP three-way handshake</li>
+                <li>TCP vs UDP</li>
+                <li>HTML headings, links, images, and lists</li>
+            </ul>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+
+        <section id="projects">
+
+            <h2>My Projects and Practice</h2>
+
+            <div class="project">
+
+                <h3>Project 1: Personal HTML Website</h3>
+
+                <p>
+                    Created a basic personal website using
+                    HTML, including headings, paragraphs,
+                    links, images, and lists.
+                </p>
+
+            </div>
+
+            <div class="project">
+
+                <h3>Project 2: HTML and CSS Portfolio</h3>
+
+                <p>
+                    Building a personal portfolio to
+                    showcase my learning journey,
+                    technical interests, and projects.
+                </p>
+
+            </div>
+
+            <div class="project">
+
+                <h3>Project 3: Networking Fundamentals</h3>
+
+                <p>
+                    Learning how computers communicate
+                    through IP addresses, DNS, TCP,
+                    UDP, and network protocols.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CYBERSECURITY INTERESTS -->
+
+        <section id="interests">
+
+            <h2>My Cybersecurity Interests</h2>
+
+            <ul>
+                <li>Network Security</li>
+                <li>Web Application Security</li>
+                <li>Ethical Hacking</li>
+                <li>Phishing Awareness</li>
+                <li>Understanding Cyber Attacks</li>
+                <li>Security Monitoring</li>
+                <li>Protecting Digital Information</li>
+            </ul>
+
+        </section>
+
+
+        <!-- USEFUL WEBSITES -->
+
+        <section id="resources">
+
+            <h2>My Useful Learning Resources</h2>
+
+            <ul>
+                <li>
+                    <a href="https://www.google.com"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Google
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://github.com"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.w3schools.com"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        W3Schools
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://developer.mozilla.org"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        MDN Web Docs
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://owasp.org"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        OWASP
+                    </a>
+                </li>
+            </ul>
+
+        </section>
+
+
+        <!-- CONNECT WITH ME -->
+
+        <section id="contact">
+
+            <h2>Connect With Me</h2>
+
+            <p>
+                I am documenting my learning journey
+                and sharing my progress through
+                GitHub and LinkedIn.
+            </p>
+
+            <a class="button"
+               href="https://github.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visit GitHub
+            </a>
+
+            <a class="button"
+               href="https://www.linkedin.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visit LinkedIn
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 My Cybersecurity Portfolio
+        </p>
+
+        <p>
+            Learning | Practising | Growing
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
